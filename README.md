@@ -2,6 +2,8 @@
 
 A browser-based 2D HTML5 Canvas platformer built with vanilla JavaScript, custom pixel-art backgrounds, and physics-based tile collision.
 
+![The Last Citadel Gameplay](gameplay.png)
+
 ## Controls
 - **Start Game:** Enter
 - **Move Left / Right:** A / D or Left / Right Arrow
